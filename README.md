@@ -18,5 +18,5 @@ A simple Streamlit app template for you to modify!
    $ streamlit run streamlit_app.py
    ```
 # 自动保活项目
-
+fork项目。输入自己域名，然后直接运行工作流程进行保活
 https://github.com/onlyno999/streamlit.io
