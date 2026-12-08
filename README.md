@@ -17,3 +17,6 @@ A simple Streamlit app template for you to modify!
    ```
    $ streamlit run streamlit_app.py
    ```
+# 自动保活项目
+
+https://github.com/onlyno999/streamlit.io
